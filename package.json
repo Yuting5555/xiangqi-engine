@@ -1,0 +1,12 @@
+{
+  "name": "xiangqi-cloudrun",
+  "version": "0.1.0",
+  "description": "象棋复盘云托管引擎服务(Pikafish UCI 包裹)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
